@@ -15,7 +15,6 @@ Create `input/agents.json` and `input/params.json` before running.
 ## Files
 
 ```
-├── main.md           # Problem formulation (reference)
 ├── model.py          # Input loading, path constants, AlgResult
 ├── objective.py      # Exact FNR objective and constraints (DP)
 ├── approx.py         # FNR approximations for the solver
